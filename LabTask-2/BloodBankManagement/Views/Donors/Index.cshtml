@@ -1,0 +1,86 @@
+@model IEnumerable<BloodBankManagement.Models.Donor>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a href="/Donors/Create">Create New</a>
+</p>
+<p>
+    <a href="/Donors/Sort">Sort by Last Donation Date</a>
+</p>
+<p>
+    <a href="/Donors/DonationCount">Donation Count</a>
+</p>
+<p>
+    <a href="/Donors/TotalVolume">Total Blood Volume</a>
+</p>
+<form method="get" action="/Donors/Filter">
+
+    <label>Blood Group:</label>
+
+    <input type="text" name="bloodGroup" />
+
+    <input type="submit" value="Search" />
+
+</form>
+
+<br />
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FullName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BloodGroup)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ContactNo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.City)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.LastDonationDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Donations)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(model => item.FullName)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.BloodGroup)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.ContactNo)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.City)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.LastDonationDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.Donations)
+                </td>
+                <td>
+                    <a href="/Donors/Edit/@item.DonorId">Edit</a> |
+                    <a href="/Donors/Details/@item.DonorId">Details</a> |
+                    <a href="/Donors/Delete/@item.DonorId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\controllers\\donorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\controllers\\donorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\totalvolume.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\totalvolume.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\donationcount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\donationcount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\sort.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\sort.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\filter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\filter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\controllers\\donationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\controllers\\donationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donations\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donations\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donations\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donations\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\models\\bloodbankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\models\\bloodbankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donations\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donations\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\views\\donors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\views\\donors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|d:\\summer 2026\\.net\\blooddonationmanagementsystem-asp.net-core-main\\bloodbankmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F97F8D3-10C5-D4D4-F932-24792BA1B67E}|BloodBankManagement\\BloodBankManagement.csproj|solutionrelative:bloodbankmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonationCount.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\DonationCount.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\DonationCount.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\DonationCount.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\DonationCount.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T08:18:20.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Index.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Index.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T05:47:43.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DonorsController.cs",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Controllers\\DonorsController.cs",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Controllers\\DonorsController.cs",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Controllers\\DonorsController.cs",
+              "RelativeToolTip": "BloodBankManagement\\Controllers\\DonorsController.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAEwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:17:10.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TotalVolume.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\TotalVolume.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\TotalVolume.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\TotalVolume.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\TotalVolume.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T08:20:51.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donations\\Index.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Index.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donations\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwCsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T06:19:41.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sort.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Sort.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Sort.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Sort.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Sort.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T08:13:25.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Filter.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Filter.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Filter.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Filter.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Filter.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T08:05:24.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DonationsController.cs",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Controllers\\DonationsController.cs",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Controllers\\DonationsController.cs",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Controllers\\DonationsController.cs",
+              "RelativeToolTip": "BloodBankManagement\\Controllers\\DonationsController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAowJEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:29:04.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donations\\Edit.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Edit.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donations\\Edit.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwDkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T06:21:43.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donations\\Delete.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Delete.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donations\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T06:24:37.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BloodBankDbContext.cs",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Models\\BloodBankDbContext.cs",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Models\\BloodBankDbContext.cs",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Models\\BloodBankDbContext.cs",
+              "RelativeToolTip": "BloodBankManagement\\Models\\BloodBankDbContext.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T04:25:12.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Create.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donations\\Create.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Create.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donations\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T06:20:21.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Details.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Details.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Details.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Details.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T05:48:39.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Delete.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Delete.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Delete.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T05:56:15.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Details.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donations\\Details.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donations\\Details.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donations\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T05:53:33.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Edit.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Edit.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Edit.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwC8AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T05:45:08.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Create.cshtml",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Views\\Donors\\Create.cshtml",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Views\\Donors\\Create.cshtml",
+              "RelativeToolTip": "BloodBankManagement\\Views\\Donors\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T05:38:26.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Program.cs",
+              "RelativeDocumentMoniker": "BloodBankManagement\\Program.cs",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\Program.cs",
+              "RelativeToolTip": "BloodBankManagement\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T04:27:55.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "BloodBankManagement\\appsettings.json",
+              "ToolTip": "D:\\Summer 2026\\.NET\\BloodDonationManagementSystem-ASP.NET-Core-main\\BloodBankManagement\\appsettings.json",
+              "RelativeToolTip": "BloodBankManagement\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T04:12:24.547Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

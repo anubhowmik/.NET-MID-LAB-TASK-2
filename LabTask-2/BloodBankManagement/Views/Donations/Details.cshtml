@@ -1,0 +1,36 @@
+@model BloodBankManagement.Models.Donation
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h2>Donation Details</h2>
+
+<table border="1" cellpadding="8">
+
+    <tr>
+        <th>Donor ID</th>
+        <td>@Model.DonorId</td>
+    </tr>
+
+    <tr>
+        <th>Donation Date</th>
+        <td>@Model.DonationDate.ToString("yyyy-MM-dd")</td>
+    </tr>
+
+    <tr>
+        <th>Volume (mL)</th>
+        <td>@Model.VolumeMl</td>
+    </tr>
+
+    <tr>
+        <th>Camp Name</th>
+        <td>@Model.CampName</td>
+    </tr>
+
+</table>
+
+<br />
+
+<a href="/Donations/Edit/@Model.DonationId">Edit</a> |
+<a href="/Donations/Index">Back to List</a>

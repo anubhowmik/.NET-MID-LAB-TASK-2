@@ -1,0 +1,56 @@
+@model BloodBankManagement.Models.Donation
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h2>Create Donation</h2>
+
+<form method="post">
+
+    <table>
+
+        <tr>
+            <td>Donor ID</td>
+            <td>
+                <input type="number" name="DonorId" value="@Model?.DonorId" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Donation Date</td>
+            <td>
+                <input type="date"
+                       name="DonationDate"
+                       />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Volume (mL)</td>
+            <td>
+                <input type="number" name="VolumeMl" value="@Model?.VolumeMl" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Camp Name</td>
+            <td>
+                <input type="text" name="CampName" value="@Model?.CampName" />
+            </td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" value="Save" />
+            </td>
+        </tr>
+
+    </table>
+
+</form>
+
+<br />
+
+<a href="/Donations/Index">Back to List</a>

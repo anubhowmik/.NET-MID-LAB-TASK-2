@@ -1,0 +1,28 @@
+﻿@model dynamic
+
+@{
+    ViewData["Title"] = "Donation Count";
+}
+
+<h2>Donation Count of Each Donor</h2>
+
+<table border="1" cellpadding="8">
+
+    <tr>
+        <th>Donor Name</th>
+        <th>Total Donation</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.FullName</td>
+            <td>@item.TotalDonation</td>
+        </tr>
+    }
+
+</table>
+
+<br />
+
+<a href="/Donors/Index">Back to List</a>

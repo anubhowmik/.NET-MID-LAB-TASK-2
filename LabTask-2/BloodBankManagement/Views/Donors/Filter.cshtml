@@ -1,0 +1,32 @@
+﻿@model IEnumerable<BloodBankManagement.Models.Donor>
+
+@{
+    ViewData["Title"] = "Filter Donors";
+}
+
+<h2>Filter Donors by Blood Group</h2>
+
+<table border="1" cellpadding="8">
+
+    <tr>
+        <th>Donor ID</th>
+        <th>Full Name</th>
+        <th>Blood Group</th>
+        <th>Contact</th>
+        <th>City</th>
+        <th>Last Donation Date</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.DonorId</td>
+            <td>@item.FullName</td>
+            <td>@item.BloodGroup</td>
+            <td>@item.ContactNo</td>
+            <td>@item.City</td>
+            <td>@item.LastDonationDate</td>
+        </tr>
+    }
+
+</table>

@@ -1,0 +1,58 @@
+@model BloodBankManagement.Models.Donation
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h2>Edit Donation</h2>
+
+<form method="post">
+
+    <input type="hidden" name="DonationId" value="@Model.DonationId" />
+
+    <table>
+
+        <tr>
+            <td>Donor ID</td>
+            <td>
+                <input type="number" name="DonorId" value="@Model.DonorId" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Donation Date</td>
+            <td>
+                <input type="date"
+                       name="DonationDate"
+                       value="@Model.DonationDate.ToString("yyyy-MM-dd")" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Volume (mL)</td>
+            <td>
+                <input type="number" name="VolumeMl" value="@Model.VolumeMl" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Camp Name</td>
+            <td>
+                <input type="text" name="CampName" value="@Model.CampName" />
+            </td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" value="Update" />
+            </td>
+        </tr>
+
+    </table>
+
+</form>
+
+<br />
+
+<a href="/Donations/Index">Back to List</a>

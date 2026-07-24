@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BloodBankManagement",
+    "\\BloodBankManagement\\bin",
+    "\\BloodBankManagement\\Controllers",
+    "\\BloodBankManagement\\Models",
+    "\\BloodBankManagement\\obj",
+    "\\BloodBankManagement\\wwwroot"
+  ],
+  "SelectedNode": "\\BloodBankManagement\\Controllers\\DonorsController.cs",
+  "PreviewInSolutionExplorer": false
+}

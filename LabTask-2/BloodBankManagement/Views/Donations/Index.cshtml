@@ -1,0 +1,44 @@
+@model IEnumerable<BloodBankManagement.Models.Donation>
+
+@{
+    ViewData["Title"] = "Donation List";
+}
+
+<h2>Donation List</h2>
+
+<p>
+    <a href="/Donations/Create">Create New</a>
+</p>
+
+<table border="1" cellpadding="8">
+
+    <tr>
+        <th>Donor ID</th>
+        <th>Donation Date</th>
+        <th>Volume (mL)</th>
+        <th>Camp Name</th>
+        <th>Action</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+
+            <td>@item.DonorId</td>
+
+            <td>@item.DonationDate.ToString("yyyy-MM-dd")</td>
+
+            <td>@item.VolumeMl</td>
+
+            <td>@item.CampName</td>
+
+            <td>
+                <a href="/Donations/Edit/@item.DonationId">Edit</a> |
+                <a href="/Donations/Details/@item.DonationId">Details</a> |
+                <a href="/Donations/Delete/@item.DonationId">Delete</a>
+            </td>
+
+        </tr>
+    }
+
+</table>
