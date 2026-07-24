@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Blood Bank Management</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f9; }
+        header { background: #b71c1c; color: #fff; padding: 14px 24px; }
+        header a { color: #fff; text-decoration: none; margin-right: 18px; font-size: 15px; }
+        header a:hover { text-decoration: underline; }
+        .container { max-width: 960px; margin: 24px auto; background: #fff; padding: 24px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; font-size: 14px; }
+        th { background: #f1f1f1; }
+        .btn { display: inline-block; padding: 6px 12px; border-radius: 4px; text-decoration: none; font-size: 13px; color: #fff; margin-right: 4px; }
+        .btn-primary { background: #b71c1c; }
+        .btn-edit { background: #1565c0; }
+        .btn-delete { background: #6d6d6d; }
+        .error { color: #b71c1c; font-size: 13px; }
+        form label { display: block; margin-top: 10px; font-weight: bold; font-size: 14px; }
+        form input[type=text], form input[type=date], form input[type=number], form select {
+            width: 100%; max-width: 400px; padding: 6px; margin-top: 4px; font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/Donor/Index">Donors</a>
+        <a href="/Donation/Index">Donations</a>
+        <a href="/Reports/FilterByBloodGroup">Filter by Blood Group</a>
+        <a href="/Reports/SortedByLastDonation">Sorted by Last Donation</a>
+        <a href="/Reports/DonationCounts">Donation Counts</a>
+        <a href="/Reports/TotalVolume">Total Volume</a>
+    </header>
+    <div class="container">
+        @RenderBody()
+    </div>
+</body>
+</html>

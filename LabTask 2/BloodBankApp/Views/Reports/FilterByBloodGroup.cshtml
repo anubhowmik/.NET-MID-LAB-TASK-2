@@ -1,0 +1,43 @@
+@model List<Donor>
+@{
+    ViewData["Title"] = "Filter by Blood Group";
+    var bloodGroups = ViewBag.BloodGroups as List<string>;
+    var selected = ViewBag.SelectedBloodGroup as string;
+}
+
+<h2>Filter Donors by Blood Group</h2>
+
+<form method="get" action="/Reports/FilterByBloodGroup">
+    <label>Blood Group</label>
+    <select name="bloodGroup">
+        <option value="">-- All --</option>
+        @foreach (var bg in bloodGroups)
+        {
+            <option value="@bg" selected="@(selected == bg)">@bg</option>
+        }
+    </select>
+    <button type="submit" class="btn btn-primary">Filter</button>
+</form>
+
+<table>
+    <tr>
+        <th>Full Name</th>
+        <th>Blood Group</th>
+        <th>Contact No</th>
+        <th>City</th>
+    </tr>
+    @foreach (var donor in Model)
+    {
+        <tr>
+            <td>@donor.FullName</td>
+            <td>@donor.BloodGroup</td>
+            <td>@donor.ContactNo</td>
+            <td>@donor.City</td>
+        </tr>
+    }
+</table>
+
+@if (!Model.Any())
+{
+    <p>No donors found for this blood group.</p>
+}

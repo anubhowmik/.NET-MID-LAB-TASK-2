@@ -1,0 +1,29 @@
+@model List<Donation>
+@{
+    ViewData["Title"] = "Donations";
+}
+
+<h2>Donation Records</h2>
+<p><a class="btn btn-primary" href="/Donation/Create">+ Add New Donation</a></p>
+
+<table>
+    <tr>
+        <th>Donor</th>
+        <th>Date</th>
+        <th>Volume (mL)</th>
+        <th>Camp</th>
+        <th>Actions</th>
+    </tr>
+    @foreach (var donation in Model)
+    {
+        <tr>
+            <td>@donation.Donor?.FullName</td>
+            <td>@donation.DonationDate.ToString("yyyy-MM-dd")</td>
+            <td>@donation.VolumeMl</td>
+            <td>@donation.CampName</td>
+            <td>
+                <a class="btn btn-delete" href="/Donation/Delete/@donation.DonationId">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

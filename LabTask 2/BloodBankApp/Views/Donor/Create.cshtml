@@ -1,0 +1,51 @@
+@model Donor
+@{
+    ViewData["Title"] = "Add Donor";
+}
+
+<h2>Add New Donor</h2>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="error">
+        <ul>
+            @foreach (var entry in ViewData.ModelState)
+            {
+                foreach (var error in entry.Value.Errors)
+                {
+                    <li>@error.ErrorMessage</li>
+                }
+            }
+        </ul>
+    </div>
+}
+
+<form method="post" action="/Donor/Create" novalidate="novalidate">
+    @Html.AntiForgeryToken()
+
+    <label>Full Name</label>
+    <input type="text" name="FullName" value="@Model?.FullName" />
+
+    <label>Blood Group</label>
+    <select name="BloodGroup">
+        <option value="">-- Select --</option>
+        @foreach (var bg in new[] { "A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-" })
+        {
+            <option value="@bg" selected="@(Model?.BloodGroup == bg)">@bg</option>
+        }
+    </select>
+
+    <label>Contact No</label>
+    <input type="text" name="ContactNo" value="@Model?.ContactNo" />
+
+    <label>City</label>
+    <input type="text" name="City" value="@Model?.City" />
+
+    <label>Last Donation Date</label>
+    <input type="date" name="LastDonationDate" value="@(Model?.LastDonationDate?.ToString("yyyy-MM-dd"))" />
+
+    <p>
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a class="btn btn-delete" href="/Donor/Index">Cancel</a>
+    </p>
+</form>
